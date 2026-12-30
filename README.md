@@ -1,6 +1,13 @@
-# 故宫 · 三维游览
+# 故宫 · 三维游览 ｜ The Forbidden City
 
-[全景](https://ironadd.github.io/gugong-3d/) · [午门](https://ironadd.github.io/gugong-3d/#wumen) · [太和殿](https://ironadd.github.io/gugong-3d/#taihedian) · [御花园](https://ironadd.github.io/gugong-3d/#yuhuayuan) · [东北角楼](https://ironadd.github.io/gugong-3d/#northeast)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/gugong-3d/)**　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
+
+从午门沿中轴线看三大殿、后三宫与御花园，切换 28 个机位。<br>
+[Fly to the Hall of Supreme Harmony](https://ironadd.github.io/gugong-3d/#taihedian) to inspect the three terraces and double eaves. Follow the central axis north to the Imperial Garden or look back from a corner tower.
+
+[![故宫三维游览 · The Forbidden City](https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gugong.webp)](https://ironadd.github.io/gugong-3d/)
+
+[午门](https://ironadd.github.io/gugong-3d/#wumen) · [太和殿](https://ironadd.github.io/gugong-3d/#taihedian) · [御花园](https://ironadd.github.io/gugong-3d/#yuhuayuan) · [东北角楼](https://ironadd.github.io/gugong-3d/#northeast)
 
 沿中轴线从天安门、端门走向午门，越过金水桥看三大殿，再向北游览后三宫与御花园。28 个机位还包括四座角楼、景山和北海白塔。
 
@@ -38,3 +45,21 @@ npm run dev
 ## 授权
 
 项目原创内容采用 [MIT 许可证](LICENSE)。使用或分发时请保留版权和许可声明。Three.js 及其附加组件的声明见 [Three.js 许可](public/THREE-LICENSE.txt)。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/pingyao-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/pingyao.webp" alt="平遥古城 · Ancient City of Pingyao"><br><strong>平遥古城</strong><br><sub>Ancient City of Pingyao</sub></a><br><a href="https://github.com/ironadd/pingyao-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/fujian-tulou-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tulou.webp" alt="福建土楼 · He’an Lou"><br><strong>福建土楼</strong><br><sub>He’an Lou</sub></a><br><a href="https://github.com/ironadd/fujian-tulou-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/nanyue-hengshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/nanyue-hengshan.webp" alt="南岳衡山 · Mount Heng, Hunan"><br><strong>南岳衡山</strong><br><sub>Mount Heng, Hunan</sub></a><br><a href="https://github.com/ironadd/nanyue-hengshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
